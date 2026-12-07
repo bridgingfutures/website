@@ -3137,3 +3137,19 @@
   date: '2026-12-03'
   quote: 'At present, there is no pathway for Ukrainian refugees to settle in the United Kingdom. ... early in the new year to debate the issue...'
   link: https://hansard.parliament.uk/commons/2026-12-03/debates/C790094E-9D38-421A-8534-4B2C47176072/BusinessOfTheHouse#:~:text=present%2C%20there%20is-,no%20pathway,-for%20Ukrainian%20refugees
+
+- name: Sir Roger Gale
+  house: Commons
+  party: Conservative
+  action_type: Debate
+  date: '2026-12-07'
+  quote: 'What her policy is on a pathway to settlement for Ukrainian refugees.'
+  link: https://hansard.parliament.uk/Commons/2026-12-07/debates/5BEA809B-3276-483B-B8DE-BEB13AA71492/UkrainianRefugees
+  
+- name: Lord Hunt of Kings Heath
+  house: Lords
+  party: Labour
+  action_type: Written Question
+  date: '2026-11-19'
+  quote: '...which existing routes to settlement allow them and their family carers to stay together if disability or caring responsibilities prevent them from meeting work or earnings requirements...'
+  link: https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/hl5606/
